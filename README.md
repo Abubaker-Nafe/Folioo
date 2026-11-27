@@ -131,12 +131,11 @@ settings are invalid, Folio uses the standard layout and shows a notice.
 Run these commands from the parent directory where you want the new checkout.
 
 ```powershell
-git clone --branch main https://github.com/M7mdNassar/nlp-doc-agent.git
-Set-Location .\nlp-doc-agent
+git clone --branch main https://github.com/Abubaker-Nafe/Folioo.git
+Set-Location .\Folioo
 ```
 
-Use the branch that contains your saved README and any other changes you want
-to recover. Use `--branch feature/Task-8-updates` if you saved them there.
+To clone another branch from your repository, replace `main` with its branch name.
 Run the remaining Compose commands from the repository root. The explicit
 `-f` arguments select the Compose files without loading the development override.
 
